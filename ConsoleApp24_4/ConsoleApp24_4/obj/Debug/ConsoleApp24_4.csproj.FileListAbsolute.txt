@@ -1,0 +1,7 @@
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\bin\Debug\ConsoleApp24_4.exe.config
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\bin\Debug\ConsoleApp24_4.exe
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\bin\Debug\ConsoleApp24_4.pdb
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\obj\Debug\ConsoleApp24_4.csproj.AssemblyReference.cache
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\obj\Debug\ConsoleApp24_4.csproj.CoreCompileInputs.cache
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\obj\Debug\ConsoleApp24_4.exe
+D:\C#_Code\ConsoleApp24_4\ConsoleApp24_4\obj\Debug\ConsoleApp24_4.pdb

@@ -1,0 +1,10 @@
+D:\C#_Code\HelloWorld\Phim\bin\Debug\Phim.exe.config
+D:\C#_Code\HelloWorld\Phim\bin\Debug\Phim.exe
+D:\C#_Code\HelloWorld\Phim\bin\Debug\Phim.pdb
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.Form1.resources
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.Properties.Resources.resources
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.csproj.GenerateResource.cache
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.exe
+D:\C#_Code\HelloWorld\Phim\obj\Debug\Phim.pdb

@@ -1,0 +1,10 @@
+D:\C#_Code\HelloWorld\KT1\bin\Debug\KT1.exe.config
+D:\C#_Code\HelloWorld\KT1\bin\Debug\KT1.exe
+D:\C#_Code\HelloWorld\KT1\bin\Debug\KT1.pdb
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.Form1.resources
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.Properties.Resources.resources
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.csproj.GenerateResource.cache
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.exe
+D:\C#_Code\HelloWorld\KT1\obj\Debug\KT1.pdb

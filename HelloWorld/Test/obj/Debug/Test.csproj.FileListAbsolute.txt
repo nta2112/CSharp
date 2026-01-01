@@ -1,0 +1,10 @@
+D:\C#_Code\HelloWorld\Test\bin\Debug\Test.exe.config
+D:\C#_Code\HelloWorld\Test\bin\Debug\Test.exe
+D:\C#_Code\HelloWorld\Test\bin\Debug\Test.pdb
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.Form1.resources
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.Properties.Resources.resources
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.csproj.GenerateResource.cache
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.exe
+D:\C#_Code\HelloWorld\Test\obj\Debug\Test.pdb

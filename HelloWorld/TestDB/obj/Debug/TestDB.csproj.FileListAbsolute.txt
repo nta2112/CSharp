@@ -1,0 +1,10 @@
+D:\C#_Code\HelloWorld\TestDB\bin\Debug\TestDB.exe.config
+D:\C#_Code\HelloWorld\TestDB\bin\Debug\TestDB.exe
+D:\C#_Code\HelloWorld\TestDB\bin\Debug\TestDB.pdb
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.Form1.resources
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.Properties.Resources.resources
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.csproj.GenerateResource.cache
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.exe
+D:\C#_Code\HelloWorld\TestDB\obj\Debug\TestDB.pdb

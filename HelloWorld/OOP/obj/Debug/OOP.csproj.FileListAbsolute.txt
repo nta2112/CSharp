@@ -1,0 +1,7 @@
+D:\C#_Code\HelloWorld\OOP\bin\Debug\OOP.exe.config
+D:\C#_Code\HelloWorld\OOP\bin\Debug\OOP.exe
+D:\C#_Code\HelloWorld\OOP\bin\Debug\OOP.pdb
+D:\C#_Code\HelloWorld\OOP\obj\Debug\OOP.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\OOP\obj\Debug\OOP.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\OOP\obj\Debug\OOP.exe
+D:\C#_Code\HelloWorld\OOP\obj\Debug\OOP.pdb

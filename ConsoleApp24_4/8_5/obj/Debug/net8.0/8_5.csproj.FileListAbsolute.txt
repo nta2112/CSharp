@@ -1,0 +1,14 @@
+D:\C#_Code\ConsoleApp24_4\8_5\bin\Debug\net8.0\8_5.exe
+D:\C#_Code\ConsoleApp24_4\8_5\bin\Debug\net8.0\8_5.deps.json
+D:\C#_Code\ConsoleApp24_4\8_5\bin\Debug\net8.0\8_5.runtimeconfig.json
+D:\C#_Code\ConsoleApp24_4\8_5\bin\Debug\net8.0\8_5.dll
+D:\C#_Code\ConsoleApp24_4\8_5\bin\Debug\net8.0\8_5.pdb
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.AssemblyInfoInputs.cache
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.AssemblyInfo.cs
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.csproj.CoreCompileInputs.cache
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.dll
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\refint\8_5.dll
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.pdb
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\8_5.genruntimeconfig.cache
+D:\C#_Code\ConsoleApp24_4\8_5\obj\Debug\net8.0\ref\8_5.dll

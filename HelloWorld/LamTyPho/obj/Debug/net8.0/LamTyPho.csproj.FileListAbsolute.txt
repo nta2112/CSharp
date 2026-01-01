@@ -1,0 +1,14 @@
+D:\C#_Code\HelloWorld\LamTyPho\bin\Debug\net8.0\LamTyPho.exe
+D:\C#_Code\HelloWorld\LamTyPho\bin\Debug\net8.0\LamTyPho.deps.json
+D:\C#_Code\HelloWorld\LamTyPho\bin\Debug\net8.0\LamTyPho.runtimeconfig.json
+D:\C#_Code\HelloWorld\LamTyPho\bin\Debug\net8.0\LamTyPho.dll
+D:\C#_Code\HelloWorld\LamTyPho\bin\Debug\net8.0\LamTyPho.pdb
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.AssemblyInfoInputs.cache
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.AssemblyInfo.cs
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.dll
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\refint\LamTyPho.dll
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.pdb
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\LamTyPho.genruntimeconfig.cache
+D:\C#_Code\HelloWorld\LamTyPho\obj\Debug\net8.0\ref\LamTyPho.dll

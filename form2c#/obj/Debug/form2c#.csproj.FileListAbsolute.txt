@@ -1,0 +1,10 @@
+D:\2023-2024\form2c#\bin\Debug\form2c#.exe.config
+D:\2023-2024\form2c#\bin\Debug\form2c#.exe
+D:\2023-2024\form2c#\bin\Debug\form2c#.pdb
+D:\2023-2024\form2c#\obj\Debug\form2c#.csproj.AssemblyReference.cache
+D:\2023-2024\form2c#\obj\Debug\form2c_.Form1.resources
+D:\2023-2024\form2c#\obj\Debug\form2c_.Properties.Resources.resources
+D:\2023-2024\form2c#\obj\Debug\form2c#.csproj.GenerateResource.cache
+D:\2023-2024\form2c#\obj\Debug\form2c#.csproj.CoreCompileInputs.cache
+D:\2023-2024\form2c#\obj\Debug\form2c#.exe
+D:\2023-2024\form2c#\obj\Debug\form2c#.pdb

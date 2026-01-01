@@ -1,0 +1,7 @@
+D:\C#_Code\ConsoleApp24_4\test\bin\Debug\test.exe.config
+D:\C#_Code\ConsoleApp24_4\test\bin\Debug\test.exe
+D:\C#_Code\ConsoleApp24_4\test\bin\Debug\test.pdb
+D:\C#_Code\ConsoleApp24_4\test\obj\Debug\test.csproj.AssemblyReference.cache
+D:\C#_Code\ConsoleApp24_4\test\obj\Debug\test.csproj.CoreCompileInputs.cache
+D:\C#_Code\ConsoleApp24_4\test\obj\Debug\test.exe
+D:\C#_Code\ConsoleApp24_4\test\obj\Debug\test.pdb

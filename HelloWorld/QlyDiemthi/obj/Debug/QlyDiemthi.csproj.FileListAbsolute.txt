@@ -1,0 +1,10 @@
+D:\C#_Code\HelloWorld\QlyDiemthi\bin\Debug\QlyDiemthi.exe.config
+D:\C#_Code\HelloWorld\QlyDiemthi\bin\Debug\QlyDiemthi.exe
+D:\C#_Code\HelloWorld\QlyDiemthi\bin\Debug\QlyDiemthi.pdb
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.Form1.resources
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.Properties.Resources.resources
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.csproj.GenerateResource.cache
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.exe
+D:\C#_Code\HelloWorld\QlyDiemthi\obj\Debug\QlyDiemthi.pdb

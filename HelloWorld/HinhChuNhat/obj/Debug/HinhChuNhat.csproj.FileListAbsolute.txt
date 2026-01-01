@@ -1,0 +1,7 @@
+D:\C#_Code\HelloWorld\HinhChuNhat\bin\Debug\HinhChuNhat.exe.config
+D:\C#_Code\HelloWorld\HinhChuNhat\bin\Debug\HinhChuNhat.exe
+D:\C#_Code\HelloWorld\HinhChuNhat\bin\Debug\HinhChuNhat.pdb
+D:\C#_Code\HelloWorld\HinhChuNhat\obj\Debug\HinhChuNhat.csproj.AssemblyReference.cache
+D:\C#_Code\HelloWorld\HinhChuNhat\obj\Debug\HinhChuNhat.csproj.CoreCompileInputs.cache
+D:\C#_Code\HelloWorld\HinhChuNhat\obj\Debug\HinhChuNhat.exe
+D:\C#_Code\HelloWorld\HinhChuNhat\obj\Debug\HinhChuNhat.pdb
